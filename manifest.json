@@ -1,0 +1,10 @@
+{
+  "id": "collapsible-view-actions",
+  "name": "Collapsible View Actions",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "탭 헤더의 버튼 줄을 접어 두고, 토글에 마우스를 올리면 아래 패널로 보여 줍니다.",
+  "author": "tlatndms2-droid",
+  "authorUrl": "https://github.com/tlatndms2-droid",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,41 @@
+/* 패널을 헤더 기준으로 띄우려고 버튼 줄을 기준 상자로 만든다 */
+.view-actions.cva-ready {
+  position: relative;
+}
+
+/* 열려 있을 때 헤더가 아래 내용(캔버스 등) 위에 그려지게 한다 */
+.view-header.cva-header-open {
+  position: relative;
+  z-index: var(--layer-popover);
+  overflow: visible;
+}
+
+.cva-panel {
+  display: none;
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  width: 220px;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 6px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow-s);
+  z-index: var(--layer-popover);
+}
+
+/* 토글과 패널 사이 틈을 패널 영역으로 덮어서, 천천히 내려가도 패널 밖으로 판정되지 않게 한다 */
+.cva-panel::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -12px;
+  height: 12px;
+}
+
+.cva-open > .cva-panel {
+  display: flex;
+}
